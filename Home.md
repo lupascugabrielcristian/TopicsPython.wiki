@@ -1,13 +1,10 @@
 ## Commands
-###Topics
+### Topics
 Show all topics<br>
 `sat`
 
 Show specific topic<br>
 `swt index`
-
-Search topics by title<br>
-`st search=[search_text]`
 
 Add new topic <br>
 `at title=[new_title]`
@@ -21,7 +18,7 @@ Change title <br>
 Change comment <br>
 `cc index comment=[new_comment]`
 
-###Links
+### Links
 Add new link <br>
 'al index link=[newlink]'
 
@@ -33,6 +30,13 @@ Change a link<br>
 
 Add new tag to a link<br>
 `tag index link=[link_index] t=[tag_string] t=[tag_string]`
+
+### Searching
+Search topics by title<br>
+`st search=[search_text]`
+
+Search in tags<br>
+`stags search=[search_text]`
 
 ### Datastore
 Save to datastore<br>
