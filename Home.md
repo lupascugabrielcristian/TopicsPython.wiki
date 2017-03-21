@@ -20,7 +20,7 @@ Change comment <br>
 
 ### Links
 Add new link <br>
-'al index link=[newlink]'
+`al index link=[newlink]`
 
 Remove a link <br>
 `rl index link=[link_index]`
