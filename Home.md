@@ -45,7 +45,6 @@ Save to datastore<br>
 Use specific datastore <br>
 `use db=[json_file_name]`
 
-SEARCH_IN_LINKS_COMMAND = "sl"
-SHOW_COMMANDS = "sc"
-PRINT_COMMAND = "com"
+Download data stores<br>
+`download`
 
