@@ -48,3 +48,6 @@ Use specific datastore <br>
 Download data stores<br>
 `download`
 
+Show available datastores<br>
+`dbs`
+
