@@ -39,7 +39,7 @@ Search in tags<br>
 `stags search=[search_text]`
 
 General search <br>
-'search [query1] [query2] ...`
+`search [query1] [query2] ...`
 
 ### Datastore
 Save to datastore<br>
