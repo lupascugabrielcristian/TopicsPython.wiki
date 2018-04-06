@@ -5,6 +5,7 @@ Show all topics<br>
 
 Show specific topic<br>
 `swt index`
+Index is the number corresponding to the topic displayed with 'sat' command
 
 Add new topic <br>
 `at title=[new_title]`
